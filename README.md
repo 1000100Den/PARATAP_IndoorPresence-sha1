@@ -1,2 +1,5 @@
-# PARATAP_IndoorPresence-sha1
-ESP32(ESP32-S3 Supermini)およびスマートフォンを用いて部屋単位でのユーザーの居場所の追跡を行うプロジェクト(sha1ミラー)
+# PARATAP_IndoorPresence
+
+BLE在室検知プロジェクト。Codex課題06（BLE RSSIロジック、シミュレーション）のモジュールを置く。
+
+ブリーフ: docs/brief.md
